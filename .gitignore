@@ -1,0 +1,4 @@
+sim
+logs/
+__pycache__/
+*.pyc
